@@ -1,0 +1,26 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
+
+@layer base {
+  * {
+    @apply border-gray-200;
+  }
+  body {
+    @apply bg-bg text-text antialiased;
+  }
+}
+
+@layer components {
+  .display {
+    @apply font-sans text-4xl font-semibold;
+  }
+  .heading {
+    @apply font-sans text-2xl font-bold;
+  }
+  .body {
+    @apply font-sans text-base leading-7;
+  }
+}
